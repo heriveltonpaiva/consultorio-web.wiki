@@ -1,0 +1,5 @@
+Welcome to the ConsultorioWeb wiki!
+
+Many patients are cared daily in a dental clinic. During the process of attendance until the query completion is generated a big flow of information, is required be registered, currently these registry are performed into blocks and chips of attendance, without any guarantee of safety, because there is no restriction of access to content, conducive to losses, besides the occupation of physical space to store the material. In this context, we can see the real need for an information system to manage and control this information.
+The Consultório Web is an information system designed to optimize and improve the flow of attendance at the dental clinic, automating all the tasks and procedures before recorded manually by dentists and attendants. This work intends to present that through the use of an information system, the routine becomes more practical and systematic, the clinic gets gain and efficiency in the process of attendance, through the control and management of information.
+
